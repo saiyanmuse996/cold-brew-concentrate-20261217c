@@ -3,10 +3,10 @@
 from pathlib import Path
 
 SEGMENTS = [
-    "Stir 100g coarse coffee (like sea salt) into ",
-    "800g cold filtered water (1:8). Cover jar, ",
-    "fridge-steep 16h. Paper-strain; secret: never ",
-    "squeeze grounds. Dilute 1:1 water/milk on ice.",
+    "Stir 100g coarse coffee (sea salt) into ",
+    "800g cold water (1:8), all wet. Cover, ",
+    "fridge-steep 16h. Rinse paper filter, strain; ",
+    "secret: never squeeze. Dilute 1:1 water/milk on ice.",
 ]
 ENTRY_TEXT = "".join(SEGMENTS)
 MUST_KEEP = ["100g", "800g", "1:8", "sea salt", "16h", "1:1", "secret"]
